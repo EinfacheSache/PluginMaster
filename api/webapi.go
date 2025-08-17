@@ -3,14 +3,15 @@ package webapi
 import (
 	"encoding/json"
 	"fmt"
-	"github.com/prometheus/client_golang/prometheus"
-	"golang.org/x/time/rate"
 	"log"
 	"net/http"
 	"plugin-master/exporter"
 	"strconv"
 	"sync"
 	"time"
+
+	"github.com/prometheus/client_golang/prometheus"
+	"golang.org/x/time/rate"
 )
 
 type stats struct {
